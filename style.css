@@ -9,7 +9,8 @@
   text-decoration: none;
   font-family: "Jost", sans-serif;
 }
-body{
+
+.extra_container{
   min-width: 1440px;
   width: 100%;
   height: auto;
@@ -99,6 +100,9 @@ header{
   position: absolute;
   z-index: 1;
   right: 475px;
+}
+.header_center i{
+  display: none;
 }
 
 .header_center_img{
@@ -668,7 +672,7 @@ header{
 }
 .xcards{
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   padding: 0 165px;
 }
 .xcards h1{
@@ -792,4 +796,522 @@ footer{
 }
 .footer_down_text p{
   color: #5D6C7B;
+}
+
+
+
+.dropDown h1 {
+  margin-bottom: 20px;
+}
+.main-container{
+  width: 900px;
+  margin-left: 200px;
+}
+.dropDownMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.dropDown {
+  margin: 40px 100px;
+  min-height: 110vh;
+}
+
+.dropMenu {
+  height: 0;
+  border-bottom: 2px solid rgb(177, 177, 177);
+  transition: all .9s ease;
+}
+
+.closed {
+  height: 450px;
+}
+
+.plus {
+  width: 20px;
+  height: 20px;
+  transform: rotate(90deg);
+  transition: all .3s ease;
+}
+
+.rotate {
+  transform: rotate(-45deg);
+}
+
+.dropText {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+}
+
+ html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+  
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      margin: 0;
+      padding: 0;
+    }
+.swiper {
+      width: 100%;
+      height: 100%;
+      
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+@media (max-width: 900px){
+  .extra_container{
+    min-width: 900px;
+    width: 100%;
+    height: auto;
+    margin: auto;
+    padding: 0 10px;
+  }
+  .header_up{
+    padding: 0 50px;
+  }
+  .header_center{
+    padding: 30px 50px;
+  }
+  .header_center .btn{
+    width: 180px;
+  }
+  .header_center .inputbtn{
+    left: 297px;
+  }
+  .header_center .search{
+    right: 280px;
+  }
+  .header_down{
+    padding: 20px 50px;
+  }
+  .section_f{
+    padding: 35px 50px;
+  }
+  .section_ftext{
+    width: 200px;
+  }
+  .section_fimg{
+    width: 500px;
+    margin-left: 160px;
+    margin-top: 50px;
+  }
+  .section_fimg img{
+    width: 400px;
+  }
+  .extra_text{
+    padding: 39px 50px;
+    gap: 50px;
+  }
+  .section_s{
+    padding: 0 50px;
+  }
+  .section_scards{
+    flex-wrap: wrap;
+    gap: 120px;
+    padding-left: 70px;
+  }
+  .banner_small{
+    padding: 50px 165px;
+  }
+  .banner_small button{
+    margin-left: 180px;
+  }
+  .banner_cards{
+    flex-wrap: wrap;
+  }
+  .dron{
+    height: 850px;
+    flex-direction: column;
+    text-align: center;
+    padding-left: 100px;
+  }
+  .dron_text{
+    padding-left: 100px;
+  }
+  .banner_cardss{
+    gap: 50px;
+    padding: 0 120px;
+  }
+  .banner_cards_title{
+    text-align: center;
+  }
+  .just_btn{
+    margin-left: 370px;
+  }
+  .kugoo{
+    width: 100%;
+    height: 1300px;
+    flex-direction: column;
+    padding-left: 150px;
+  }
+  .container{
+    margin: 100px 30px;
+  }
+  .container_up{
+    margin-bottom: 50px;
+  }
+  .container_down{
+    gap: 10px;
+    margin-left: 10px;
+  }
+  .section_image{
+    width: 820px;
+    height: 630px;
+  }
+  .foto{
+    overflow: hidden;
+  }
+  .obzor{
+    padding: 116px 50px;
+    overflow: hidden;
+  }
+  .new{
+    padding-left: 50px;
+  }
+  .main-container{
+    width: 700px;
+    margin-left: 20px;
+  }
+  .xxcard{
+    flex-wrap: wrap;
+    margin-left: 50px;
+  }
+  .xcards h1{
+    margin-left: 50px;
+  }
+  footer{
+    height: 750px;
+  }
+  .footer_input{
+    padding: 14px 20px;
+  }
+  .footer_input input{
+    width: 210px;
+    margin-left: 30px;
+  }
+  .footer_input button{
+    margin-left: 10px;
+  }
+  .footer_center{
+    padding: 0 50px;
+  }
+  .footer_numbers{
+    margin-left: 50px;
+  }
+  .footer_ads{
+    margin: 0 50px;
+    overflow: hidden;
+  }
+  .footer_down{
+    padding: 20px 50px;
+  }
+  
+}
+
+@media(max-width:600px){
+  .extra_container{
+    min-width: 600px;
+    width: 100%;
+    height: auto;
+    padding: 0 0;
+  }
+  header .header_up{
+    display: none !important;
+  }
+  .header_down{
+    display: none;
+  }
+  .header_center button{
+    display: none;
+  }
+  .header_center_img,input{
+    display: none;
+  }
+  .search{
+    display: none !important;
+  }
+  .header_center i{
+    display: block;
+    margin-left: 400px;
+  }
+  .section_f{
+    width: 600px;
+    text-align: center;
+    padding-left: 200px;
+  }
+  .section_fimg{
+    display: none;
+  }
+  .section_ftext{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+  }
+  .extra_text{
+    width: 600px;
+    padding: 35px 10px;
+    overflow: hidden !important;
+  }
+  .extra_text img{
+    display: none;
+  }
+  .section_s{
+    padding: 0 10px;
+  }
+  .section_stitle{
+    width: 600px;
+    gap: 20px;
+    overflow: hidden;
+  }
+  .section_scards{
+    padding-left: 20px;
+    gap: 70px;
+  }
+  .banner_small button{
+    margin-left: 80px;
+  }
+  .banner_small{
+    width: 600px;
+    padding: 50px 50px;
+  }
+  .dron{
+    width: 600px;
+    padding-right: 100px;
+    padding-left: 0;
+    overflow: hidden;
+  }
+  .banner_cards_title{
+    width: 600px;
+    padding: 35px 50px;
+    padding-right: 00px;
+  }
+  .banner_cardss{
+    padding: 0 0px;
+  }
+  .just_btn{
+    margin-left: 230px;
+  }
+  .kugoo{
+    width: 600px;
+    height: 1400px;
+    padding-left: 1px;
+  }
+  .kugoo_text{
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+  .container_up{
+   width: 600px;
+  }
+  .container_down{
+    width: 640px;
+    gap: 10px;
+  }
+  .container_down_card{
+    width: 270px;
+   overflow: hidden;
+  }
+  .section_image{
+    width: 570px;
+    height: 500px;
+    margin-right: 20px;
+  }
+  .foto{
+    width: 600px;
+  }
+  .new{
+    width: 600px;
+    overflow: hidden;
+  }
+  .obzor{
+    width: 600px;
+    overflow: hidden;
+  }
+  .main-container{
+    width: 550px;
+    margin-left: -60px;
+  }
+  .xxcard{
+    margin-left: -10px;
+  }
+  .xcards{
+    padding: 0 20px;
+  }
+  .xxcard h1{
+    margin-left: -120px;
+  }
+  .footer_input{
+    width: 600px;
+  }
+  .footer_center{
+    flex-direction: column;
+  }
+
+  .footer_numbers{
+    padding-top: 40px;
+    margin-left: -5px;
+  }
+  .footer_num:nth-child(3){
+    display: none;
+  }
+  .footer_ads{
+    width: 600px;
+    flex-direction: column;
+    padding-left: -20px;
+  }
+  .footer_down{
+    width: 600px;
+    gap: 30px;
+  }
+}
+@media(max-width: 350px){
+  .extra_container{
+    min-width: 350px;
+    width: 100%;
+    height: auto;
+  }
+  .header_center i{
+    margin-left: 190px;
+  }
+  .header_center{
+    padding: 30px 10px;
+  }
+  .section_f{
+    width: 100%;
+    height: 600px;
+    padding: 0 70px;
+  }
+  .section_ftext h1{
+    width: 300px;
+  }
+  .extra_text{
+    width: 100%;
+    overflow: hidden;
+  }
+  .section_stitle{
+    width: 350px;
+    gap: 5px;
+    overflow: hidden;
+  }
+  .section_scards{
+    padding-left: 50px;
+  }
+  .section_scards:nth-child(2){
+   display: none;
+  }
+  .banner_card{
+    width: 250px;
+    height: 254px;
+    overflow: hidden;
+  }
+  .dron_img{
+    display: none;
+  }
+  .dron{
+    width: 340px;
+    height: 600px;
+    padding: 0;
+    padding-right: 50px;
+  }
+  .banner_cards_title{
+    flex-direction: column;
+    margin-left: -120px;
+    padding: 0 100px;
+  }
+  .banner_cardss{
+    margin-left: 50px;
+  }
+  .kugoo_img{
+    display: none;
+  }
+  .kugoo{
+    width: 350px;
+    height: 800px;
+  }
+  .kugoo h1{
+    font-size: 30px;
+  }
+  .kugoo_text_t{
+    width: 300px;
+  }
+  .container_up{
+    margin-left: -25px;
+    overflow: hidden;
+  }
+  .just_btn{
+    margin-left: 100px;
+  }
+  .container_up{
+    width: 350px; 
+  }
+  .container_up h1{
+    font-size: 30px;
+  }
+  .container_down{
+    width: 350px;
+  }
+  .section_image{
+    width: 340px;
+    height: 350px;
+    margin-left: 5px;
+  }
+  .foto{
+    width: 350px;
+  }
+  .obzor{
+    width: 350px;
+    padding: 116px 10px;
+  }
+  .obzor_title a{
+    display: none;
+  }
+  .new{
+    width: 350px;
+    padding-left: 10px;
+  }
+  .main-container{
+    width: 300px;
+    margin-left: -70px;
+  }
+  .footer_input{
+    width: 350px;
+    overflow: hidden;
+  }
+  .footer_center{
+    width: 350px;
+    overflow: hidden;
+  }
+  .footer_down{
+    display: none;
+  }
+  .footer_ads{
+    display: none;
+  }
 }
